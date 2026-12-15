@@ -1,0 +1,7 @@
+/* Apaga la "iluminación cinemática" (el brillo de colores alrededor del vídeo).
+   No cambia el ajuste de YouTube: simplemente oculta el efecto. */
+#cinematics,
+#cinematics-container,
+#shorts-cinematic-container {
+  display: none !important;
+}

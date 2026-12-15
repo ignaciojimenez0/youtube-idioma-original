@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Idioma Original",
+  "version": "1.0",
+  "description": "Pone el audio y los subtítulos de YouTube en el idioma original del vídeo.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["estilos.css"]
+    }
+  ]
+}
